@@ -1,10 +1,18 @@
 ## Ultrasonic-level-sensor
 
+Der ultrasonic-level-sensor (uls) ist Bestandteil der Mastermasterarbeit "Konstruktion und Erprobung von low-budget-Sensorik für die Füllstandsmessung in der Siedlungentwässerung" am Institut für Siedlungs- und Industriewasserwirtschaft der TU Dresden. Die Aufgabe war es auf Grundlage der open-source Plattform Arduino einen Füllstandsensor mit Loggereinheit und eigener Stromversorgung zu bauen und im Anschluss zu testen. Der fertige Sensor ist in der Abbildung 1 dargestellt. 
+
 <img src="https://user-images.githubusercontent.com/70631304/92606397-2b6f3e80-f2b3-11ea-8f05-4b970a96bed0.JPG" data-canonical-src="https://user-images.githubusercontent.com/70631304/92606397-2b6f3e80-f2b3-11ea-8f05-4b970a96bed0.JPG" width="400" height="424" />
 
-(Picture of the full device)
+(Abbildung 1: Ultrasonic-level-sensor (Uls))
 
-## Costs
+Für die Tests wurden zwei Ultraschallsensoren ausgewählt. Dazu gehören der HC-SR04 und der JNS-SR04T. 
+
+## Costs und Components
+
+In der folgenden Tabelle sind die Komponenten und deren Kosten aufgelistet (stand 09.2020). Die angegebenen Kosten entsprechen teilweise nicht dem tatsächlichen Einzelpreis, sondern dem Preis und einer Mehrfachbestellung. Zu den Komponenten gehören eine Echtzeituhr ([RTC DS3231](https://www.az-delivery.de/products/ds3231-real-time-clock?variant=27476182729)), ein [SD-Card Modul](https://www.az-delivery.de/products/ds3231-real-time-clock?variant=27476182729), ein Temperatursensor [DS18B20](https://www.az-delivery.de/products/2er-set-ds18b20-mit-3m-kabel?_pos=7&_sid=e86faebe5&_ss=r), das Gehäuse für die [Loggereinheit](https://www.amazon.de/Xcase-Universal-Box-wasserdichter-Transportboxen/dp/B005F7Y1TO/ref=sxts_sxwds-bia-wc-drs1_0?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&cv_ct_cx=wasserdichte+box&dchild=1&keywords=wasserdichte+box&pd_rd_i=B005F7Y1TO&pd_rd_r=f6992545-f2d0-4ec3-a1a8-39e734fa86df&pd_rd_w=VyCWJ&pd_rd_wg=tuop9&pf_rd_p=578deb70-f9b7-4aa5-9f96-98765f2717c8&pf_rd_r=F72BWAD0TVE7PFGH7EPS&psc=1&qid=1602072768&sr=1-1-5a42e879-3844-4142-9c14-e77fe027c877), das Gehäuse für die [Sensoreinheit](https://www.amazon.de/Aufbewahrungsbox-Shockproof-Druckfest-Wasserdicht-Aufbewahrungskoffer/dp/B07FZ4NT8D/ref=sxts_sxwds-bia-wc-drs1_0?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&cv_ct_cx=outdoor+box&dchild=1&keywords=outdoor+box&pd_rd_i=B07FZ4NT8D&pd_rd_r=5b094836-fa61-4691-959a-59cb71a44782&pd_rd_w=uCIfG&pd_rd_wg=2pp7H&pf_rd_p=578deb70-f9b7-4aa5-9f96-98765f2717c8&pf_rd_r=TAFCCN40RFE0ATGK9ABZ&psc=1&qid=1602072742&sr=1-1-5a42e879-3844-4142-9c14-e77fe027c877), Powerbank, [Batterien](https://www.nkon.nl/de/rechargeable/li-ion/18650-size/samsung-inr18650-35e.html?gclid=CjwKCAjwzvX7BRAeEiwAsXExo2gBQz5Xn-bGz6dLVuZXGeIqv9mKMKh-3jlvEHnZgmDelMSyQRwOKRoCd4QQAvD_BwE), die Microcontroller [Arduino Nano](https://www.az-delivery.de/products/nano-v3-mit-ch340-arduino-kompatibel?variant=5041534107675) und [Arduino Mini Pro](https://www.az-delivery.de/products/pro-mini-100-arduino-kompatibel?variant=19691164893280), die Sensoren [HC-SR04](https://www.az-delivery.de/products/3er-set-hc-sr04-ultraschallmodule?variant=6107570339867) und [JNS-SR04T](https://www.amazon.de/KeeYees-Ultraschall-Integriert-Wasserdicht-Ultraschallsonde/dp/B07V5H344W/ref=sr_1_2?dchild=1&keywords=jns+sr04&qid=1602073317&sr=8-2) und die Kabel mit [0,6mm²](https://www.amazon.de/AOHEWEI-Adriges-Anh%C3%A4nger-Wohnwagen-Industrie/dp/B07R4M7HXN/ref=sr_1_13?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=0%2C6mm%C2%B2+kabel+5m&qid=1602072901&sr=8-13) und [0,34mm²](https://www.amazon.de/gp/product/B07TJYH7QM/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1).
+
+Die Kosten des ULSs belaufen sich zwischen 70 und 95€. Andere notwendige Kleinteile sind in der Rechnung nicht enthalten, da diese für das Einzelgerät vernachlässigbar gering sind.
 
 | Component | Costs [€] |
 | ------------- | ------------- |
@@ -23,8 +31,10 @@
 ## Methods
 
 ### Simple Disatance Measuring
+Die einfache Abstandsmessung soll die Genauigkeit der zwei verwendeten Sensoren beschreiben. Hierbei wird, wie in Abbildung 2 dargestellt, die Sensoreinheit paralell zu einer glatten Wand ausgerichtet und ein bestimmter Abstand eingestellt. In der Auswertung lässt sich durch Bestimmung der Standardabweichung und der Differenz von dem Mittelwert aus der Messung und dem eingestellten Abstand eine Aussage zur Genauigkeit beider Sensoren treffen.
 
 <img src="https://user-images.githubusercontent.com/70631304/93771237-87c04f80-fc1d-11ea-8d87-f0cb935c0f03.jpeg" data-canonical-src="https://user-images.githubusercontent.com/70631304/93771237-87c04f80-fc1d-11ea-8d87-f0cb935c0f03.jpeg" width="400" height="352" />
+(Abbildung 2: Einfache Abstandsmessung)
 
 <img src="https://user-images.githubusercontent.com/70631304/93771850-572ce580-fc1e-11ea-95c1-ba8ba598a745.png" data-canonical-src="https://user images.githubusercontent.com/70631304/93771850-572ce580-fc1e-11ea-95c1-ba8ba598a745.png" width="600" height="948" /> <img src="https://user-images.githubusercontent.com/70631304/93771718-2cdb2800-fc1e-11ea-9c49-06cc5ed37034.png
 " data-canonical-src="https://user-images.githubusercontent.com/70631304/93771718-2cdb2800-fc1e-11ea-9c49-06cc5ed37034.png" width="600" height="948" />
