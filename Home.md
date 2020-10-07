@@ -34,7 +34,7 @@ Die Kosten des ULSs belaufen sich zwischen 70 und 95€. Andere notwendige Klein
 Die einfache Abstandsmessung soll die Genauigkeit der zwei verwendeten Sensoren beschreiben. Hierbei wird, wie in Abbildung 2 dargestellt, die Sensoreinheit paralell zu einer glatten Wand ausgerichtet und ein bestimmter Abstand eingestellt. In der Auswertung lässt sich durch Bestimmung der Standardabweichung und der Differenz von dem Mittelwert aus der Messung und dem eingestellten Abstand eine Aussage zur Genauigkeit beider Sensoren treffen.
 
 <img src="https://user-images.githubusercontent.com/70631304/93771237-87c04f80-fc1d-11ea-8d87-f0cb935c0f03.jpeg" data-canonical-src="https://user-images.githubusercontent.com/70631304/93771237-87c04f80-fc1d-11ea-8d87-f0cb935c0f03.jpeg" width="400" height="352" />
-(Abbildung 2: Einfache Abstandsmessung)
+<p>(Abbildung 2: Einfache Abstandsmessung)</p>
 
 <img src="https://user-images.githubusercontent.com/70631304/93771850-572ce580-fc1e-11ea-95c1-ba8ba598a745.png" data-canonical-src="https://user images.githubusercontent.com/70631304/93771850-572ce580-fc1e-11ea-95c1-ba8ba598a745.png" width="600" height="948" /> <img src="https://user-images.githubusercontent.com/70631304/93771718-2cdb2800-fc1e-11ea-9c49-06cc5ed37034.png
 " data-canonical-src="https://user-images.githubusercontent.com/70631304/93771718-2cdb2800-fc1e-11ea-9c49-06cc5ed37034.png" width="600" height="948" />
