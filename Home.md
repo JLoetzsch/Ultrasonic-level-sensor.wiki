@@ -2,7 +2,6 @@
 
 Der ultrasonic-level-sensor (uls) ist Bestandteil der Mastermasterarbeit "Konstruktion und Erprobung von low-budget-Sensorik für die Füllstandsmessung in der Siedlungentwässerung" am Institut für Siedlungs- und Industriewasserwirtschaft der TU Dresden. Die Aufgabe war es auf Grundlage der open-source Plattform Arduino einen Füllstandsensor mit Loggereinheit und eigener Stromversorgung zu bauen und im Anschluss zu testen. Der fertige Sensor ist in der Abbildung 1 dargestellt. 
 
-<p align="left">text</p>
 <img src="https://user-images.githubusercontent.com/70631304/92606397-2b6f3e80-f2b3-11ea-8f05-4b970a96bed0.JPG" data-canonical-src="https://user-images.githubusercontent.com/70631304/92606397-2b6f3e80-f2b3-11ea-8f05-4b970a96bed0.JPG" width="400" height="424" />
 
 (Abbildung 1: Ultrasonic-level-sensor (Uls))
