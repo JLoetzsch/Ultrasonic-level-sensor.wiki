@@ -58,17 +58,17 @@ Die einfache Abstandsmessung soll die Genauigkeit der zwei verwendeten Sensoren 
 <img src="https://user-images.githubusercontent.com/70631304/93771178-72e3bc00-fc1d-11ea-9805-d3ba38136bf4.jpeg" data-canonical-src="https://user-images.githubusercontent.com/70631304/93771178-72e3bc00-fc1d-11ea-9805-d3ba38136bf4.jpeg" width="400" height="532" />
 <p>(Abbildung 5: Versuchsaufbau Abstandsmessung zu Wasseroberfläche)</p>
 
-<p>Text</p>
+<p>In der Abbildung 6 sind die Ergebnisse beider Versuchsdurchläufe mit dem JNS-SR04T dargestellt. Die obere Grafik zeigt die Ergebnisse zu einer glatten Wasseroberfläche und die unteren zu einer bewegten. Bei der Messung zu einer glatten Wasseroberfläche ähnelt sich die Grafik zu der einfachen Abstandsmessung bei 100cm. Die Messung zu einer bewegten Wasseroberfläche hingegen weist eine größere Streuung auf. In absoluten Zahlen beträgt die Standardabweichung bei beiden Durchläufen 0,2cm und die Differenz von Mittelwert und Abstand circa 2cm. Damit lässt sich eine Verschlechterung der Ergebnisse durch eine bewegte Wasseroberfläche nicht nachweisen. </p>
 
 <img src="https://user-images.githubusercontent.com/70631304/93893760-4d72b300-fcee-11ea-90cf-49ef9cf3190d.png" data-canonical-src="https://user-images.githubusercontent.com/70631304/93893760-4d72b300-fcee-11ea-90cf-49ef9cf3190d.png" width="600" height="630" />
 <p>(Abbildung 6: Ergebnisse Abstandsmessung zu Wasseroberfläche mit JNS-SR04T)</p>
 
-<p>Text</p>
+<p>Die Ergebnisse mit dem HC-SR04 sind in der Abbildung 7 dargestellt. Ähnlich wie beim JNS-SR04 ist beim zweiten Durchlauf eine größe Streuung zu erkennen, aber auch hier weisen die absoluten Zahlen keinen Unterschied zwischen den Versuchen auf. Die Standardabweichung beträgt hier jeweils 0,4cm und die Differnz von Mittelwert zu Abstand jeweils 2,2cm.</p>
 
 <img src="https://user-images.githubusercontent.com/70631304/93893672-3207a800-fcee-11ea-8619-63a0600e8dd5.png" data-canonical-src="https://user-images.githubusercontent.com/70631304/93893672-3207a800-fcee-11ea-8619-63a0600e8dd5.png" width="600" height="630" />
 <p>(Abbildung 7: Ergebnisse Abstandsmessung zu Wasseroberfläche mit HC-SR04)</p>
 
-<p>Text</p>
+<p>Abschließend konnte bei keinem der Senoren ein Unterschied zwischen glatter und bewegter Wasseroberfläche festgestellt werden. Weiter untersucht werden könnte der Einfluss einer stärker verformten Wasseroberfläche.</p>
 
 ### Influence of Temperature
  
