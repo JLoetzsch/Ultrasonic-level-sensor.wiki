@@ -33,7 +33,7 @@ Die Kosten des ULSs belaufen sich zwischen 70 und 95€. Andere notwendige Klein
 ## Methods
 
 ### Simple Disatance Measuring
-Die einfache Abstandsmessung soll die Genauigkeit der zwei verwendeten Sensoren beschreiben. Hierbei wird, wie in Abbildung 2 dargestellt, die Sensoreinheit paralell zu einer glatten Wand ausgerichtet und ein bestimmter Abstand eingestellt. In der Auswertung lässt sich durch Bestimmung der Standardabweichung und der Differenz von dem Mittelwert aus der Messung und dem eingestellten Abstand eine Aussage zur Genauigkeit beider Sensoren treffen. Die Versuchsdauer beträgt jeweils circa drei Tage bei einem Messintervall von einer Sekunde. Die Temperatur wurde bei der Berechnung der Einzelmesswerte mit berücksichtigt.
+Die einfache Abstandsmessung soll die Genauigkeit der zwei verwendeten Sensoren beschreiben. Hierbei wird, wie in Abbildung 2 dargestellt, die Sensoreinheit parallel zu einer glatten Wand ausgerichtet und ein bestimmter Abstand eingestellt. In der Auswertung lässt sich durch Bestimmung der Standardabweichung und der Differenz von dem Mittelwert aus der Messung und dem eingestellten Abstand eine Aussage zur Genauigkeit beider Sensoren treffen. Die Versuchsdauer beträgt jeweils circa drei Tage bei einem Messintervall von einer Sekunde. Die Temperatur wurde bei der Berechnung der Einzelmesswerte mit berücksichtigt.
 
 <img src="https://user-images.githubusercontent.com/70631304/93771237-87c04f80-fc1d-11ea-8d87-f0cb935c0f03.jpeg" data-canonical-src="https://user-images.githubusercontent.com/70631304/93771237-87c04f80-fc1d-11ea-8d87-f0cb935c0f03.jpeg" width="400" height="352" />
 <p>(Abbildung 2: Einfache Abstandsmessung)</p>
@@ -53,14 +53,22 @@ Die einfache Abstandsmessung soll die Genauigkeit der zwei verwendeten Sensoren 
 
 ### Distance Measuring to Water
 
-<p>Text</p>
+<p>In einem weiteren Versuch soll das Verhalten der Sensoren zu einer Wasseroberfläche untersucht werden. Hierfür werden die Sensoren über ein Wasserbecken mit den Maßen 1000x1000x100mm gehängt und parallel ausgerichtet (siehe Abbildung 5). Der Abstand zwischen Sohle und Sensor betrug circa 100cm. Der genaue Abstand wurde bei jedem Versuch neu bestimmt. Das Messintervall betrug eine Sekunde und die Versuchsdauer circa 3 Tage. Um herauszufinden, wie sich die Sensoren bei einer bewegten Wasseroberfläche verhalten, wurde in einem zweiten Durchlauf eine kleine Aquariumspumpe in das Becken gelegt. Diese erzeugt auf der Wasseroberfläche Unebenheiten, welche die Reflektion der Ultraschallwellen beeinflussen können.</p>
 
 <img src="https://user-images.githubusercontent.com/70631304/93771178-72e3bc00-fc1d-11ea-9805-d3ba38136bf4.jpeg" data-canonical-src="https://user-images.githubusercontent.com/70631304/93771178-72e3bc00-fc1d-11ea-9805-d3ba38136bf4.jpeg" width="400" height="532" />
 <p>(Abbildung 5: Versuchsaufbau Abstandsmessung zu Wasseroberfläche)</p>
+
+<p>Text</p>
+
 <img src="https://user-images.githubusercontent.com/70631304/93893760-4d72b300-fcee-11ea-90cf-49ef9cf3190d.png" data-canonical-src="https://user-images.githubusercontent.com/70631304/93893760-4d72b300-fcee-11ea-90cf-49ef9cf3190d.png" width="600" height="630" />
-<p>(Abbildung 6: Ergebnisse Abstandsmessung zu glatter Wasseroberfläche)</p>
+<p>(Abbildung 6: Ergebnisse Abstandsmessung zu Wasseroberfläche mit JNS-SR04T)</p>
+
+<p>Text</p>
+
 <img src="https://user-images.githubusercontent.com/70631304/93893672-3207a800-fcee-11ea-8619-63a0600e8dd5.png" data-canonical-src="https://user-images.githubusercontent.com/70631304/93893672-3207a800-fcee-11ea-8619-63a0600e8dd5.png" width="600" height="630" />
-<p>(Abbildung 7: Ergebnisse Abstandsmessung zu bewegter Wasseroberfläche)</p>
+<p>(Abbildung 7: Ergebnisse Abstandsmessung zu Wasseroberfläche mit HC-SR04)</p>
+
+<p>Text</p>
 
 ### Influence of Temperature
  
