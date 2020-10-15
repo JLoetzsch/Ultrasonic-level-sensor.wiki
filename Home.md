@@ -8,7 +8,7 @@ Der ultrasonic-level-sensor (uls) ist Bestandteil der Masterarbeit "Konstruktion
 
 Für die Tests wurden zwei Ultraschallsensoren ausgewählt. Dazu gehören der HC-SR04 und der JNS-SR04T. 
 
-## Costs und Components
+## Kosten und Bauteile
 
 In der folgenden Tabelle 1 sind die Komponenten und deren Kosten aufgelistet (stand 09.2020). Die angegebenen Kosten entsprechen teilweise nicht dem tatsächlichen Einzelpreis, sondern dem Preis und einer Mehrfachbestellung. Zu den Komponenten gehören eine Echtzeituhr ([RTC DS3231](https://www.az-delivery.de/products/ds3231-real-time-clock?variant=27476182729)), ein [SD-Card Modul](https://www.az-delivery.de/products/ds3231-real-time-clock?variant=27476182729), ein Temperatursensor [DS18B20](https://www.az-delivery.de/products/2er-set-ds18b20-mit-3m-kabel?_pos=7&_sid=e86faebe5&_ss=r), das Gehäuse für die [Loggereinheit](https://www.amazon.de/Xcase-Universal-Box-wasserdichter-Transportboxen/dp/B005F7Y1TO/ref=sxts_sxwds-bia-wc-drs1_0?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&cv_ct_cx=wasserdichte+box&dchild=1&keywords=wasserdichte+box&pd_rd_i=B005F7Y1TO&pd_rd_r=f6992545-f2d0-4ec3-a1a8-39e734fa86df&pd_rd_w=VyCWJ&pd_rd_wg=tuop9&pf_rd_p=578deb70-f9b7-4aa5-9f96-98765f2717c8&pf_rd_r=F72BWAD0TVE7PFGH7EPS&psc=1&qid=1602072768&sr=1-1-5a42e879-3844-4142-9c14-e77fe027c877), das Gehäuse für die [Sensoreinheit](https://www.amazon.de/Aufbewahrungsbox-Shockproof-Druckfest-Wasserdicht-Aufbewahrungskoffer/dp/B07FZ4NT8D/ref=sxts_sxwds-bia-wc-drs1_0?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&cv_ct_cx=outdoor+box&dchild=1&keywords=outdoor+box&pd_rd_i=B07FZ4NT8D&pd_rd_r=5b094836-fa61-4691-959a-59cb71a44782&pd_rd_w=uCIfG&pd_rd_wg=2pp7H&pf_rd_p=578deb70-f9b7-4aa5-9f96-98765f2717c8&pf_rd_r=TAFCCN40RFE0ATGK9ABZ&psc=1&qid=1602072742&sr=1-1-5a42e879-3844-4142-9c14-e77fe027c877), Powerbank, [Batterien](https://www.nkon.nl/de/rechargeable/li-ion/18650-size/samsung-inr18650-35e.html?gclid=CjwKCAjwzvX7BRAeEiwAsXExo2gBQz5Xn-bGz6dLVuZXGeIqv9mKMKh-3jlvEHnZgmDelMSyQRwOKRoCd4QQAvD_BwE), die Microcontroller [Arduino Nano](https://www.az-delivery.de/products/nano-v3-mit-ch340-arduino-kompatibel?variant=5041534107675) und [Arduino Mini Pro](https://www.az-delivery.de/products/pro-mini-100-arduino-kompatibel?variant=19691164893280), die Sensoren [HC-SR04](https://www.az-delivery.de/products/3er-set-hc-sr04-ultraschallmodule?variant=6107570339867) und [JNS-SR04T](https://www.amazon.de/KeeYees-Ultraschall-Integriert-Wasserdicht-Ultraschallsonde/dp/B07V5H344W/ref=sr_1_2?dchild=1&keywords=jns+sr04&qid=1602073317&sr=8-2) und die Kabel mit [0,6mm²](https://www.amazon.de/AOHEWEI-Adriges-Anh%C3%A4nger-Wohnwagen-Industrie/dp/B07R4M7HXN/ref=sr_1_13?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=0%2C6mm%C2%B2+kabel+5m&qid=1602072901&sr=8-13) und [0,34mm²](https://www.amazon.de/gp/product/B07TJYH7QM/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1).
 
@@ -16,7 +16,7 @@ Die Kosten des ULSs belaufen sich zwischen 70 und 95€. Andere notwendige Klein
 
 <p>(Tabelle 1: Kostenauflistung)</p>
 
-| Component | Costs [€] |
+| Bauteil | Kosten [€] |
 | ------------- | ------------- |
 | RTC DS3231  | 3.83  |
 | SD-Card Modul  | 2.16  |
@@ -30,9 +30,9 @@ Die Kosten des ULSs belaufen sich zwischen 70 und 95€. Andere notwendige Klein
 | Wire 5m 0,6mm² / 0,34mm² | 17.89/ 11.30  |
 |total = | 77.95/ 92.65 |
 
-## Methods
+## Erprobung des ULS
 
-### Simple Disatance Measuring
+### Einfache Abstandsmessung
 Die einfache Abstandsmessung soll die Genauigkeit der zwei verwendeten Sensoren beschreiben. Hierbei wird, wie in Abbildung 2 dargestellt, die Sensoreinheit parallel zu einer glatten Wand ausgerichtet und ein bestimmter Abstand eingestellt. In der Auswertung lässt sich durch Bestimmung der Standardabweichung und der Differenz von dem Mittelwert aus der Messung und dem eingestellten Abstand eine Aussage zur Genauigkeit beider Sensoren treffen. Die Versuchsdauer beträgt jeweils circa drei Tage bei einem Messintervall von einer Sekunde. Die Temperatur wurde bei der Berechnung der Einzelmesswerte mit berücksichtigt.
 
 <img src="https://user-images.githubusercontent.com/70631304/93771237-87c04f80-fc1d-11ea-8d87-f0cb935c0f03.jpeg" data-canonical-src="https://user-images.githubusercontent.com/70631304/93771237-87c04f80-fc1d-11ea-8d87-f0cb935c0f03.jpeg" width="400" height="352" />
@@ -51,7 +51,7 @@ Die einfache Abstandsmessung soll die Genauigkeit der zwei verwendeten Sensoren 
 <p>Aus den Ergebnissen geht hervor, dass der JNS-SR04T im geringen Maße genauer ist als der HC-SR04. Beide Sensoren sind aber für die Füllstandsmessung ausreichend genau. Soll Geld gesparrt werden empfiehlt sich der HC-SR04 Ultraschallsensor. Der JNS-SR04T ist insbesondere durch sein witterungsfestes Gehäuse zu empfehlen, da dieses im Einsatz in der Siedlungswasserwirtschaft mehr Schutz bietet als der HC-SR04.</p>
 
 
-### Distance Measuring to Water
+### Abstandsmessung zu Wasseroberfläche
 
 <p>In einem weiteren Versuch soll das Verhalten der Sensoren zu einer Wasseroberfläche untersucht werden. Hierfür werden die Sensoren über ein Wasserbecken mit den Maßen 1000x1000x100mm gehängt und parallel ausgerichtet (siehe Abbildung 5). Der Abstand zwischen Sohle und Sensor betrug circa 100cm. Der genaue Abstand wurde bei jedem Versuch neu bestimmt. Das Messintervall betrug eine Sekunde und die Versuchsdauer circa 3 Tage. Um herauszufinden, wie sich die Sensoren bei einer bewegten Wasseroberfläche verhalten, wurde in einem zweiten Durchlauf eine kleine Aquariumspumpe in das Becken gelegt. Diese erzeugt auf der Wasseroberfläche Unebenheiten, welche die Reflektion der Ultraschallwellen beeinflussen können.</p>
 
@@ -70,25 +70,27 @@ Die einfache Abstandsmessung soll die Genauigkeit der zwei verwendeten Sensoren 
 
 <p>Abschließend konnte bei keinem der Senoren ein Unterschied zwischen glatter und bewegter Wasseroberfläche festgestellt werden. Weiter untersucht werden könnte der Einfluss einer stärker verformten Wasseroberfläche.</p>
 
-### Influence of Temperature
- 
-### Time Drift
-Table 2.: Results with Arduino Nano
+### Zeitlicher Drift
+<p>Neben den Versuchen zu den Sensoren wurden auch Aspekte der anderen Komponenten geprüft. Dazu gehört die Untersuchung zum zeitlichen Drift des Arduino Nano und der verbauten Echtzeituhr DS3231. Das Ziel war es herauszufinden, ob der Arduino Nano auch ohne die Echtzeiuhr die Daten zeitlich zuverlässig abfragt und speichert. Hierfür wurde ein Sketch geschrieben, der den Microcontroller im Sekundentakt hochzählen lässt. Das Program [CoolTerm](https://coolterm.en.lo4d.com/windows) ermöglicht die serielle Ausgabe auf einem Computer zu speichern und diese mit einem Zeitstempel der synchronisierten Computeruhr zu versehen. Es wurden drei Versuchsdurchläufe mit unterschiedlicher Länge gemacht. Die Ergebnisse sind in Tabelle 3 aufgelistet. Hierbei ist deutlich zu erkennen, dass bereits nach einem halben Tag der zeitliche Versatz 850s oder 14,2 min. Der zeitliche Versatz beträgt Konstant 1,2s/min und somit kann man die Daten nicht mehr zuverlässig zeitlich zuordnen.</p>
+
+Tabelle 3: Ergebnisse mit Arduino Nano
 | t<sub>L</sub> [d] | Δt [s] |
 | ------------- | ------------- |
 | 0.5  | 850  |
 | 1.0  | 1709  |
 | 1.5  | 2616  |
 
-Table 3.: Results with real time clock (RTC)
+<p>Im zweiten Teil wurde der zeitliche Versatz der Echtzeituhr untersucht. Hierfür wurde Sketch aus Teil insofern verändert, dass jede Sekunde seriell die Uhrzeit der Echtzeiuhr ausgeben wird. Die serielle Ausgabe wird wieder mit dem Programm CoolTerm aufgezeichnet. Da mit einem geringen Drift zu rechnen ist, wurde die Versuchzeit von vier Tagen gewählt. Nach circa 4,1d ergab sich ein zeitlicher Versatz einer Sekunde. </p>
+
+Tabelle 4: Ergebnissse mit Echtzeituhr
 | t<sub>L</sub> [d] | Δt [s] |
 | ------------- | ------------- |
 | 4.1  | ~1 |
 
 
 ### Quality
-
-Tabelle 4
+<p>Text.</p>
+Tabelle 5
 
 | Nr. | t<sub>m,mittel</sub> [µs] | σ<sub>t</sub> [µs] |
 | ------------- | ------------- | ------------- |
@@ -102,7 +104,7 @@ Tabelle 4
 | 8 | 1664  | 6  |
 
 
-### Field Test
+### Feldversuch am Lockwitzbach
 
 <img src="https://user-images.githubusercontent.com/70631304/93893222-aee65200-fced-11ea-8526-3ce377d1ae7a.jpg" data-canonical-src="https://user-images.githubusercontent.com/70631304/93893222-aee65200-fced-11ea-8526-3ce377d1ae7a.jpg" width="400" height="408" />
 <p>(Abbildung 8: Versuchseinrichtung am Lockwitzbach)</p>
