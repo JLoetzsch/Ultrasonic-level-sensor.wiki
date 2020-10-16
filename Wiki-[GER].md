@@ -53,7 +53,7 @@ Die einfache Abstandsmessung soll die Genauigkeit der zwei verwendeten Sensoren 
 
 ### Abstandsmessung zu Wasseroberfläche
 
-<p>In einem weiteren Versuch soll das Verhalten der Sensoren zu einer Wasseroberfläche untersucht werden. Hierfür werden die Sensoren über ein Wasserbecken mit den Maßen 1000x1000x100mm gehängt und parallel ausgerichtet (siehe Abbildung 5). Der Abstand zwischen Sohle und Sensor betrug circa 100cm. Der genaue Abstand wurde bei jedem Versuch neu bestimmt. Das Messintervall betrug eine Sekunde und die Versuchsdauer circa 3 Tage. Um herauszufinden, wie sich die Sensoren bei einer bewegten Wasseroberfläche verhalten, wurde in einem zweiten Durchlauf eine kleine Aquariumspumpe in das Becken gelegt. Diese erzeugt auf der Wasseroberfläche Unebenheiten, welche die Reflektion der Ultraschallwellen beeinflussen können.</p>
+<p>In einem weiteren Versuch soll das Verhalten der Sensoren zu einer Wasseroberfläche untersucht werden. Hierfür werden die Sensoren über ein Wasserbecken mit den Maßen 1000x1000x150mm gehängt und parallel ausgerichtet (siehe Abbildung 5). Der Abstand zwischen Sohle und Sensor betrug circa 100cm. Der genaue Abstand wurde bei jedem Versuch neu bestimmt. Das Messintervall betrug eine Sekunde und die Versuchsdauer circa 3 Tage. Um herauszufinden, wie sich die Sensoren bei einer bewegten Wasseroberfläche verhalten, wurde in einem zweiten Durchlauf eine kleine Aquariumspumpe in das Becken gelegt. Diese erzeugt auf der Wasseroberfläche Unebenheiten, welche die Reflektion der Ultraschallwellen beeinflussen können.</p>
 
 <img src="https://user-images.githubusercontent.com/70631304/93771178-72e3bc00-fc1d-11ea-9805-d3ba38136bf4.jpeg" data-canonical-src="https://user-images.githubusercontent.com/70631304/93771178-72e3bc00-fc1d-11ea-9805-d3ba38136bf4.jpeg" width="400" height="532" />
 <p>(Abbildung 5: Versuchsaufbau Abstandsmessung zu Wasseroberfläche)</p>
@@ -80,7 +80,7 @@ Tabelle 3: Ergebnisse mit Arduino Nano
 | 1.0  | 1709  |
 | 1.5  | 2616  |
 
-<p>Im zweiten Teil wurde der zeitliche Versatz der Echtzeituhr untersucht. Hierfür wurde Sketch aus Teil insofern verändert, dass jede Sekunde seriell die Uhrzeit der Echtzeiuhr ausgeben wird. Die serielle Ausgabe wird wieder mit dem Programm CoolTerm aufgezeichnet. Da mit einem geringen Drift zu rechnen ist, wurde die Versuchzeit von vier Tagen gewählt. Nach circa 4,1d ergab sich ein zeitlicher Versatz einer Sekunde. </p>
+<p>Im zweiten Teil wurde der zeitliche Versatz der Echtzeituhr untersucht. Hierfür wurde Sketch aus Teil insofern verändert, dass jede Sekunde seriell die Uhrzeit der Echtzeiuhr ausgeben wird. Die serielle Ausgabe wird wieder mit dem Programm CoolTerm aufgezeichnet. Da mit einem geringen Drift zu rechnen ist, wurde die Versuchzeit von vier Tagen gewählt. Nach circa 4,1d ergab sich ein zeitlicher Versatz von einer Sekunde. </p>
 
 Tabelle 4: Ergebnissse mit Echtzeituhr
 | t<sub>L</sub> [d] | Δt [s] |
@@ -105,7 +105,7 @@ Tabelle 5
 
 
 ### Feldversuch am Lockwitzbach
-
+<p>Text.</p>
 <img src="https://user-images.githubusercontent.com/70631304/93893222-aee65200-fced-11ea-8526-3ce377d1ae7a.jpg" data-canonical-src="https://user-images.githubusercontent.com/70631304/93893222-aee65200-fced-11ea-8526-3ce377d1ae7a.jpg" width="400" height="408" />
 <p>(Abbildung 8: Versuchseinrichtung am Lockwitzbach)</p>
 
