@@ -6,7 +6,22 @@ Der ultrasonic-level-sensor (uls) ist Bestandteil der Masterarbeit "Konstruktion
 
 (Abbildung 1: Ultrasonic-level-sensor (Uls))
 
-Für die Tests wurden zwei Ultraschallsensoren ausgewählt. Dazu gehören der HC-SR04 und der JNS-SR04T. 
+Für die Tests wurden zwei Ultraschallsensoren ausgewählt. Dazu gehören der HC-SR04 und der JNS-SR04T.
+
+
+***
+
+###Inhaltsverzeichnis
+
+ **1. Kosten und Bauteile**
+ **2. Erprobung des ULS**  
+ **2.1 Einfache Abstandsmessung**  
+ **2.2 Abstandsmessung zu Wasseroberfläche**  
+ **2.3 Feldversuch**  
+ **3. Zusammenfassung**    
+
+***
+
 
 ## Kosten und Bauteile
 
@@ -30,9 +45,9 @@ Die Kosten des ULSs belaufen sich zwischen 70 und 95€. Andere notwendige Klein
 | Wire 5m 0,6mm² / 0,34mm² | 17.89/ 11.30  |
 |total = | 77.95/ 92.65 |
 
-## Erprobung des ULS
+## 2. Erprobung des ULS
 
-### Einfache Abstandsmessung
+### 2.1 Einfache Abstandsmessung
 Die einfache Abstandsmessung soll die Genauigkeit der zwei verwendeten Sensoren beschreiben. Hierbei wird, wie in Abbildung 2 dargestellt, die Sensoreinheit parallel zu einer glatten Wand ausgerichtet und ein bestimmter Abstand eingestellt. In der Auswertung lässt sich durch Bestimmung der Standardabweichung und der Differenz von dem Mittelwert aus der Messung und dem eingestellten Abstand eine Aussage zur Genauigkeit beider Sensoren treffen. Die Versuchsdauer beträgt jeweils circa drei Tage bei einem Messintervall von einer Sekunde. Die Temperatur wurde bei der Berechnung der Einzelmesswerte mit berücksichtigt.
 
 <img src="https://user-images.githubusercontent.com/70631304/93771237-87c04f80-fc1d-11ea-8d87-f0cb935c0f03.jpeg" data-canonical-src="https://user-images.githubusercontent.com/70631304/93771237-87c04f80-fc1d-11ea-8d87-f0cb935c0f03.jpeg" width="400" height="352" />
@@ -51,7 +66,7 @@ Die einfache Abstandsmessung soll die Genauigkeit der zwei verwendeten Sensoren 
 <p>Aus den Ergebnissen geht hervor, dass der JNS-SR04T im geringen Maße genauer ist als der HC-SR04. Beide Sensoren sind aber für die Füllstandsmessung ausreichend genau. Soll Geld gesparrt werden empfiehlt sich der HC-SR04 Ultraschallsensor. Der JNS-SR04T ist insbesondere durch sein witterungsfestes Gehäuse zu empfehlen, da dieses im Einsatz in der Siedlungswasserwirtschaft mehr Schutz bietet als der HC-SR04.</p>
 
 
-### Abstandsmessung zu Wasseroberfläche
+### 2.2 Abstandsmessung zu Wasseroberfläche
 
 <p>In einem weiteren Versuch soll das Verhalten der Sensoren zu einer Wasseroberfläche untersucht werden. Hierfür werden die Sensoren über ein Wasserbecken mit den Maßen 1000x1000x150mm gehängt und parallel ausgerichtet (siehe Abbildung 5). Der Abstand zwischen Sohle und Sensor betrug circa 100cm. Der genaue Abstand wurde bei jedem Versuch neu bestimmt. Das Messintervall betrug eine Sekunde und die Versuchsdauer circa 3 Tage. Um herauszufinden, wie sich die Sensoren bei einer bewegten Wasseroberfläche verhalten, wurde in einem zweiten Durchlauf eine kleine Aquariumspumpe in das Becken gelegt. Diese erzeugt auf der Wasseroberfläche Unebenheiten, welche die Reflektion der Ultraschallwellen beeinflussen können.</p>
 
@@ -70,7 +85,7 @@ Die einfache Abstandsmessung soll die Genauigkeit der zwei verwendeten Sensoren 
 
 <p>Abschließend konnte bei keinem der Senoren ein Unterschied zwischen glatter und bewegter Wasseroberfläche festgestellt werden. Weiter untersucht werden könnte der Einfluss einer stärker verformten Wasseroberfläche.</p>
 
-### Zeitlicher Drift
+### 2.3 Zeitlicher Drift
 <p>Neben den Versuchen zu den Sensoren wurden auch Aspekte der anderen Komponenten geprüft. Dazu gehört die Untersuchung zum zeitlichen Drift des Arduino Nano und der verbauten Echtzeituhr DS3231. Das Ziel war es herauszufinden, ob der Arduino Nano auch ohne die Echtzeiuhr die Daten zeitlich zuverlässig abfragt und speichert. Hierfür wurde ein Sketch geschrieben, der den Microcontroller im Sekundentakt hochzählen lässt. Das Program [CoolTerm](https://coolterm.en.lo4d.com/windows) ermöglicht die serielle Ausgabe auf einem Computer zu speichern und diese mit einem Zeitstempel der synchronisierten Computeruhr zu versehen. Es wurden drei Versuchsdurchläufe mit unterschiedlicher Länge gemacht. Die Ergebnisse sind in Tabelle 3 aufgelistet. Hierbei ist deutlich zu erkennen, dass bereits nach einem halben Tag der zeitliche Versatz 850s oder 14,2 min. Der zeitliche Versatz beträgt Konstant 1,2s/min und somit kann man die Daten nicht mehr zuverlässig zeitlich zuordnen.</p>
 
 Tabelle 3: Ergebnisse mit Arduino Nano
@@ -88,23 +103,8 @@ Tabelle 4: Ergebnissse mit Echtzeituhr
 | 4.1  | ~1 |
 
 
-### Quality
-<p>Text.</p>
-Tabelle 5
 
-| Nr. | t<sub>m,mittel</sub> [µs] | σ<sub>t</sub> [µs] |
-| ------------- | ------------- | ------------- |
-| 1  | 1664  | 11  |
-| 2  | 1666  | 12  |
-| 3  | 1641  | 13  |
-| 4  | 1657  | 8  |
-| 5  | 1664  | 15  |
-| 6  | 1629  | 32  |
-| 7 | 1666  | 13  |
-| 8 | 1664  | 6  |
-
-
-### Feldversuch am Lockwitzbach
+### 2.5 Feldversuch am Lockwitzbach
 <p>Text.</p>
 <img src="https://user-images.githubusercontent.com/70631304/93893222-aee65200-fced-11ea-8526-3ce377d1ae7a.jpg" data-canonical-src="https://user-images.githubusercontent.com/70631304/93893222-aee65200-fced-11ea-8526-3ce377d1ae7a.jpg" width="400" height="408" />
 <p>(Abbildung 8: Versuchseinrichtung am Lockwitzbach)</p>
@@ -113,4 +113,4 @@ Tabelle 5
 <img src="https://user-images.githubusercontent.com/70631304/93892030-5f535680-fcec-11ea-96b9-2ac441b0b8d1.png" data-canonical-src="https://user-images.githubusercontent.com/70631304/93892030-5f535680-fcec-11ea-96b9-2ac441b0b8d1.png" width="600" height="318" />
 <p>(Abbildung 9: Ergebnisse Feldversuch)</p>
 
-## Summary
+## 3 Summary
