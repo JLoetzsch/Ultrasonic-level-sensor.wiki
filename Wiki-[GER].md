@@ -19,7 +19,9 @@ Der **ultrasonic-level-sensor (uls)** ist Bestandteil der Masterarbeit _"Konstru
  
  **2.2 Abstandsmessung zu Wasseroberfläche** 
  
- **2.3 Feldversuch**  
+ **2.3 Zeitlicher Drift**
+
+ **2.4 Feldversuch**  
 
  **3. Zusammenfassung**    
 
@@ -30,7 +32,6 @@ Der **ultrasonic-level-sensor (uls)** ist Bestandteil der Masterarbeit _"Konstru
 
 In der folgenden **Tabelle 1** sind die Komponenten und deren Kosten aufgelistet (stand 09.2020). Die angegebenen Kosten entsprechen teilweise nicht dem tatsächlichen Stückpreis, sondern dem Preis bei einer Mehrfachbestellung. Zu den Komponenten gehören eine Echtzeituhr ([RTC DS3231](https://www.az-delivery.de/products/ds3231-real-time-clock?variant=27476182729)), ein [SD-Card Modul](https://www.az-delivery.de/products/copy-of-spi-reader-micro-speicherkartenmodul-fur-arduino?variant=6107610710043), ein Temperatursensor [DS18B20](https://www.az-delivery.de/products/2er-set-ds18b20-mit-3m-kabel?_pos=7&_sid=e86faebe5&_ss=r), das Gehäuse für die [Loggereinheit](https://www.amazon.de/Xcase-Universal-Box-wasserdichter-Transportboxen/dp/B005F7Y1TO/ref=sxts_sxwds-bia-wc-drs1_0?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&cv_ct_cx=wasserdichte+box&dchild=1&keywords=wasserdichte+box&pd_rd_i=B005F7Y1TO&pd_rd_r=f6992545-f2d0-4ec3-a1a8-39e734fa86df&pd_rd_w=VyCWJ&pd_rd_wg=tuop9&pf_rd_p=578deb70-f9b7-4aa5-9f96-98765f2717c8&pf_rd_r=F72BWAD0TVE7PFGH7EPS&psc=1&qid=1602072768&sr=1-1-5a42e879-3844-4142-9c14-e77fe027c877), das Gehäuse für die [Sensoreinheit](https://www.amazon.de/Aufbewahrungsbox-Shockproof-Druckfest-Wasserdicht-Aufbewahrungskoffer/dp/B07FZ4NT8D/ref=sxts_sxwds-bia-wc-drs1_0?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&cv_ct_cx=outdoor+box&dchild=1&keywords=outdoor+box&pd_rd_i=B07FZ4NT8D&pd_rd_r=5b094836-fa61-4691-959a-59cb71a44782&pd_rd_w=uCIfG&pd_rd_wg=2pp7H&pf_rd_p=578deb70-f9b7-4aa5-9f96-98765f2717c8&pf_rd_r=TAFCCN40RFE0ATGK9ABZ&psc=1&qid=1602072742&sr=1-1-5a42e879-3844-4142-9c14-e77fe027c877), Powerbank, [Batterien](https://www.nkon.nl/de/rechargeable/li-ion/18650-size/samsung-inr18650-35e.html?gclid=CjwKCAjwzvX7BRAeEiwAsXExo2gBQz5Xn-bGz6dLVuZXGeIqv9mKMKh-3jlvEHnZgmDelMSyQRwOKRoCd4QQAvD_BwE), die Microcontroller [Arduino Nano](https://www.az-delivery.de/products/nano-v3-mit-ch340-arduino-kompatibel?variant=5041534107675) und [Arduino Mini Pro](https://www.az-delivery.de/products/pro-mini-100-arduino-kompatibel?variant=19691164893280), die Sensoren [HC-SR04](https://www.az-delivery.de/products/3er-set-hc-sr04-ultraschallmodule?variant=6107570339867) und [JNS-SR04T](https://www.amazon.de/KeeYees-Ultraschall-Integriert-Wasserdicht-Ultraschallsonde/dp/B07V5H344W/ref=sr_1_2?dchild=1&keywords=jns+sr04&qid=1602073317&sr=8-2) und die Kabel mit [0,6mm²](https://www.amazon.de/AOHEWEI-Adriges-Anh%C3%A4nger-Wohnwagen-Industrie/dp/B07R4M7HXN/ref=sr_1_13?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=0%2C6mm%C2%B2+kabel+5m&qid=1602072901&sr=8-13) und [0,34mm²](https://www.amazon.de/gp/product/B07TJYH7QM/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1).
 
-Die Kosten des ULSs belaufen sich zwischen 70 und 95€. Andere notwendige Kleinteile sind in der Rechnung nicht enthalten. Hinweise zur Konstruktion lassen sich aus der beigelegten Masterarbeit entnehmen und dem Video (hier einfügen).
 
 <p>(Tabelle 1: Kostenauflistung)</p>
 
@@ -47,6 +48,14 @@ Die Kosten des ULSs belaufen sich zwischen 70 und 95€. Andere notwendige Klein
 | Sensor JNS-SR04T/ HCR SR04 | 8.09/ 2.00  |
 | Wire 5m 0,6mm² / 0,34mm² | 17.89/ 11.30  |
 |total = | 77.95/ 92.65 |
+
+Die Kosten des ULSs belaufen sich zwischen 70 und 95€. Andere notwendige Kleinteile sind in der Rechnung nicht enthalten. Hinweise zur Konstruktion lassen sich aus der beigelegten Masterarbeit entnehmen und dem Video (hier einfügen).
+
+Ein paar wichtige Punkte die während der Konstruktion aufgefallen sind:
+* bei der Powerbank darauf achten, dass diese nicht über eine automatische Unterspannungsabschlatung verfügt 
+* das Messgerät benötigt eine Echtzeituhr, da der Microcontroller über einen starken Zeitdrift verfügt
+* je länger das Kabel zwischen Arduino und Sensor, desto mehr nimmt die Genauigkeit ab, der Grund dafür ist das Kommunikationsprotokoll I²C, welches hierbei an seine physikalischen Genzen stößt
+* eine getrennte Bauweise von Sensor- und  Loggereinheit bietet den Vorteil einer leichtere Sensoreinheit, welche sich einfacher einbauen lässt und im Fall eines Überstauereignis wird nur ein Teil des Messgerätes zerstört
 
 ## 2. Erprobung des ULS
 
