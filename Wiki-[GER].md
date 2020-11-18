@@ -49,7 +49,7 @@ In der folgenden **Tabelle 1** sind die Komponenten und deren Kosten aufgelistet
 | Wire 5m 0,6mm² / 0,34mm² | 17.89/ 11.30  |
 |total = | 77.95/ 92.65 |
 
-Die Kosten des ULSs belaufen sich zwischen 70 und 95€. Andere notwendige Kleinteile sind in der Rechnung nicht enthalten. Hinweise zur Konstruktion lassen sich aus der beigelegten Masterarbeit entnehmen und dem Video (hier einfügen).
+Die Kosten des ULSs belaufen sich zwischen 70€ und 95€. Andere notwendige Kleinteile sind in der Rechnung nicht enthalten. Hinweise zur Konstruktion lassen sich aus der beigelegten Masterarbeit entnehmen und dem Video (hier einfügen).
 
 Ein paar wichtige Punkte die während der Konstruktion aufgefallen sind:
 * bei der Powerbank darauf achten, dass diese nicht über eine automatische Unterspannungsabschlatung verfügt 
