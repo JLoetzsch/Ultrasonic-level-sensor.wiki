@@ -19,7 +19,7 @@ The **ultrasonic-level-sensor (uls)** is a part of the master thesis _"Konstrukt
  
  **2.2  Distance Measuring to Water Surface**
 
- **2.3 Time Drift 
+ **2.3 Time Drift**
  
  **2.4 Field Test**  
 
@@ -118,12 +118,12 @@ table 4: Results with real time clock
 
 
 ### 2.4 Field Test Lockwitzbach
-The field test took place at the Lockwitzbach in Dresden. For this purpose, the sensors (see ** figure 8 **) were attached to the masonry of a steel bridge using angled perforated plates. The distance from the bottom to the sensor could be determined from the water level and the distance from the water surface to the sensor. The test duration was 3 weeks with a measurement interval of one minute.
+The field test took place at the Lockwitzbach in Dresden. For this purpose, the sensors (see **figure 8**) were attached to the masonry of a steel bridge using angled perforated plates. The distance from the bottom to the sensor could be determined from the water level and the distance from the water surface to the sensor. The test duration was 3 weeks with a measurement interval of one minute.
 
 <img src="https://user-images.githubusercontent.com/70631304/93893222-aee65200-fced-11ea-8526-3ce377d1ae7a.jpg" data-canonical-src="https://user-images.githubusercontent.com/70631304/93893222-aee65200-fced-11ea-8526-3ce377d1ae7a.jpg" width="400" height="408" />
 <p>(figure 8: Experimental setup at Lockwitzbach)</p>
 
-** Figure 9 ** shows the results of the field test. Due to a technical defect, the measuring device with the JNS-SR04T failed in the second week. When replacing the batteries, a cable connection had come loose. This constructive weakness has been remedied. The blue data points show the measurement data of the comparison sensor ** Nivus Compact **
+**Figure 9** shows the results of the field test. Due to a technical defect, the measuring device with the JNS-SR04T failed in the second week. When replacing the batteries, a cable connection had come loose. This constructive weakness has been remedied. The blue data points show the measurement data of the comparison sensor **Nivus Compact**
 
 <img src="https://user-images.githubusercontent.com/70631304/93892030-5f535680-fcec-11ea-96b9-2ac441b0b8d1.png" data-canonical-src="https://user-images.githubusercontent.com/70631304/93892030-5f535680-fcec-11ea-96b9-2ac441b0b8d1.png" width="600" height="318" />
 <p>(figure 9: results field test)</p>
